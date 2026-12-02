@@ -5,3 +5,6 @@ Gemfile.lock
 .DS_Store
 .jekyll-cache
 git-update.sh
+
+# Private career records and CV sources — never publish
+cv/
